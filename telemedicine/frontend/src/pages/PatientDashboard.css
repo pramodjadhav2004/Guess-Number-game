@@ -1,0 +1,105 @@
+.patient-dashboard {
+  padding-top: 24px;
+  padding-bottom: 40px;
+}
+
+.dashboard-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 24px;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.dashboard-header h1 {
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: #1e293b;
+}
+
+.btn-urgent {
+  font-size: 1rem;
+  font-weight: 700;
+  padding: 12px 24px;
+  letter-spacing: 0.02em;
+  box-shadow: 0 4px 12px rgba(220,38,38,0.3);
+  animation: pulse-red 2s infinite;
+}
+
+@keyframes pulse-red {
+  0%, 100% { box-shadow: 0 4px 12px rgba(220,38,38,0.3); }
+  50%       { box-shadow: 0 4px 24px rgba(220,38,38,0.6); }
+}
+
+.critical-banner {
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+.triage-card .triage-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 20px;
+}
+
+.triage-item {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.triage-label {
+  font-size: 0.78rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: #64748b;
+  font-weight: 600;
+}
+
+.triage-value {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #1e293b;
+}
+
+.position-number {
+  font-size: 2.2rem;
+  font-weight: 800;
+  color: #2563eb;
+}
+
+.notifications-panel .notification-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.notification-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 12px;
+  border-radius: 8px;
+  font-size: 0.9rem;
+}
+
+.notification-info     { background: #dbeafe; color: #1d4ed8; }
+.notification-warning  { background: #fef3c7; color: #92400e; }
+.notification-critical { background: #fee2e2; color: #b91c1c; }
+.notification-success  { background: #dcfce7; color: #15803d; }
+
+.notification-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: currentColor;
+  flex-shrink: 0;
+}
+
+@media (max-width: 600px) {
+  .dashboard-header { flex-direction: column; align-items: flex-start; }
+  .triage-card .triage-grid { grid-template-columns: 1fr 1fr; }
+  .position-number { font-size: 1.6rem; }
+}

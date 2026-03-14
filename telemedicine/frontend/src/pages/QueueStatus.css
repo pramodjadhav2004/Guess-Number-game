@@ -1,0 +1,123 @@
+.queue-status-page {
+  padding-top: 24px;
+  padding-bottom: 40px;
+  max-width: 640px;
+}
+
+.queue-status-card { text-align: center; }
+
+.queue-position-display {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  margin: 24px 0;
+}
+
+.queue-pos-label {
+  font-size: 0.82rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #64748b;
+  font-weight: 600;
+}
+
+.queue-pos-number {
+  font-size: 5rem;
+  font-weight: 900;
+  color: #2563eb;
+  line-height: 1;
+}
+
+.queue-pos-of {
+  font-size: 0.92rem;
+  color: #64748b;
+}
+
+.progress-bar-wrapper {
+  margin-bottom: 8px;
+}
+
+.progress-bar-track {
+  height: 12px;
+  background: #e2e8f0;
+  border-radius: 999px;
+  overflow: hidden;
+  margin-bottom: 6px;
+}
+
+.progress-bar-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #2563eb, #3b82f6);
+  border-radius: 999px;
+  transition: width 0.8s ease;
+}
+
+.progress-label {
+  font-size: 0.82rem;
+  color: #64748b;
+}
+
+.queue-info-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 20px;
+  text-align: left;
+  margin-top: 20px;
+}
+
+.queue-info-item {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 14px;
+  background: #f8fafc;
+  border-radius: 8px;
+}
+
+.queue-info-label {
+  font-size: 0.78rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: #64748b;
+  font-weight: 600;
+}
+
+.queue-info-value {
+  font-size: 1rem;
+  font-weight: 600;
+  color: #1e293b;
+}
+
+.countdown {
+  font-family: 'Courier New', monospace;
+  font-size: 1.4rem;
+  color: #2563eb;
+}
+
+.you-are-next {
+  font-size: 1rem;
+  justify-content: center;
+  font-weight: 600;
+}
+
+.youre-next-badge {
+  background: #dcfce7;
+  color: #15803d;
+  font-weight: 700;
+  padding: 8px 16px;
+  border-radius: 999px;
+  font-size: 0.9rem;
+  display: inline-block;
+  margin-top: 8px;
+}
+
+.queue-status-embedded {
+  text-align: center;
+  padding: 8px 0;
+}
+
+.queue-status-empty {
+  padding: 16px 0;
+  text-align: center;
+}

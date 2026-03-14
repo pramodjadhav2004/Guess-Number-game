@@ -1,0 +1,57 @@
+.queue-table-wrapper {
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.queue-table-empty {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 48px;
+  color: #94a3b8;
+  gap: 12px;
+}
+
+.queue-empty-icon {
+  font-size: 2.5rem;
+}
+
+.patient-name-cell {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 600;
+}
+
+.critical-tag {
+  font-size: 0.72rem;
+  background: #fee2e2;
+  color: #b91c1c;
+  padding: 2px 8px;
+  border-radius: 999px;
+  font-weight: 600;
+}
+
+.priority-score {
+  font-weight: 700;
+  color: #2563eb;
+  font-size: 0.95rem;
+}
+
+.reassign-cell {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  min-width: 260px;
+}
+
+.reassign-select {
+  flex: 1;
+  padding: 6px 10px;
+  font-size: 0.85rem;
+}
+
+@media (max-width: 768px) {
+  .reassign-cell { flex-direction: column; min-width: 160px; }
+}

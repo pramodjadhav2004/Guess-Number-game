@@ -1,0 +1,74 @@
+.join-queue-form {
+  max-width: 560px;
+}
+
+.triage-result {
+  border-radius: 12px;
+  overflow: hidden;
+  border: 1.5px solid #e2e8f0;
+}
+
+.triage-result-header {
+  background: linear-gradient(135deg, #1e40af, #2563eb);
+  color: #fff;
+  padding: 24px;
+  text-align: center;
+}
+
+.triage-icon {
+  font-size: 2.4rem;
+  display: block;
+  margin-bottom: 8px;
+}
+
+.triage-result-header h3 {
+  font-size: 1.3rem;
+  font-weight: 700;
+  margin-bottom: 4px;
+}
+
+.triage-result-header p {
+  font-size: 0.88rem;
+  opacity: 0.85;
+}
+
+.critical-warning {
+  margin: 16px;
+  border-radius: 8px;
+}
+
+.triage-result-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 16px;
+  padding: 20px;
+}
+
+.triage-result-item {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 14px;
+  background: #f8fafc;
+  border-radius: 8px;
+}
+
+.triage-result-label {
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: #64748b;
+  font-weight: 600;
+}
+
+.triage-result-value {
+  font-size: 1rem;
+  font-weight: 600;
+  color: #1e293b;
+}
+
+.triage-result-value.position {
+  font-size: 1.5rem;
+  color: #2563eb;
+  font-weight: 800;
+}

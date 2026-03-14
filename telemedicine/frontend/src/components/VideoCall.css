@@ -1,0 +1,122 @@
+.video-call {
+  position: fixed;
+  inset: 0;
+  background: #0a0a0a;
+  z-index: 3000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.video-remote {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.video-local {
+  position: absolute;
+  bottom: 100px;
+  right: 24px;
+  width: 200px;
+  height: 140px;
+  object-fit: cover;
+  border-radius: 12px;
+  border: 2px solid rgba(255,255,255,0.3);
+  box-shadow: 0 8px 24px rgba(0,0,0,0.5);
+  z-index: 3010;
+  background: #1a1a2e;
+}
+
+.video-timer {
+  position: absolute;
+  top: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  color: #fff;
+  background: rgba(0,0,0,0.5);
+  padding: 6px 18px;
+  border-radius: 999px;
+  font-family: 'Courier New', monospace;
+  font-size: 1.1rem;
+  font-weight: 700;
+  z-index: 3010;
+  backdrop-filter: blur(4px);
+}
+
+.video-connecting {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  background: rgba(0,0,0,0.7);
+  z-index: 3005;
+  color: #fff;
+  font-size: 1rem;
+}
+
+.video-controls {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  padding: 20px 32px;
+  background: linear-gradient(transparent, rgba(0,0,0,0.8));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  z-index: 3010;
+}
+
+.video-btn {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  background: rgba(255,255,255,0.15);
+  border: none;
+  border-radius: 12px;
+  padding: 14px 20px;
+  color: #fff;
+  cursor: pointer;
+  font-size: 1.5rem;
+  transition: all 0.2s ease;
+  min-width: 72px;
+  backdrop-filter: blur(4px);
+}
+
+.video-btn span {
+  font-size: 0.7rem;
+  font-weight: 500;
+  letter-spacing: 0.02em;
+}
+
+.video-btn:hover { background: rgba(255,255,255,0.25); transform: translateY(-2px); }
+.video-btn-active { background: rgba(255,255,255,0.3); }
+.video-btn-end { background: rgba(220,38,38,0.8); }
+.video-btn-end:hover { background: rgba(220,38,38,1); }
+
+.video-error {
+  position: absolute;
+  top: 24px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: #dc2626;
+  color: #fff;
+  padding: 10px 20px;
+  border-radius: 8px;
+  font-size: 0.9rem;
+  z-index: 3020;
+  max-width: 80%;
+  text-align: center;
+}
+
+@media (max-width: 600px) {
+  .video-local { width: 120px; height: 90px; }
+  .video-controls { padding: 16px; gap: 12px; }
+  .video-btn { min-width: 56px; padding: 10px 14px; }
+}

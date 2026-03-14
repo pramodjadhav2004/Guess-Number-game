@@ -1,0 +1,148 @@
+.navbar {
+  background: #1e40af;
+  color: #fff;
+  position: sticky;
+  top: 0;
+  z-index: 900;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.15);
+}
+
+.navbar-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+  height: 64px;
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+.navbar-brand {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 1.2rem;
+  font-weight: 800;
+  color: #fff;
+  text-decoration: none;
+  white-space: nowrap;
+  letter-spacing: -0.01em;
+}
+
+.navbar-brand:hover { opacity: 0.9; }
+
+.navbar-links {
+  display: flex;
+  list-style: none;
+  gap: 4px;
+  flex: 1;
+}
+
+.navbar-link {
+  padding: 7px 14px;
+  border-radius: 8px;
+  color: rgba(255,255,255,0.8);
+  text-decoration: none;
+  font-size: 0.93rem;
+  font-weight: 500;
+  transition: all 0.15s;
+}
+
+.navbar-link:hover       { background: rgba(255,255,255,0.12); color: #fff; }
+.navbar-link-active      { background: rgba(255,255,255,0.2); color: #fff; font-weight: 600; }
+
+.navbar-right {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-left: auto;
+}
+
+.navbar-user {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+}
+
+.navbar-user-name {
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: #fff;
+}
+
+.navbar-role-badge {
+  font-size: 0.65rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  padding: 1px 7px;
+  border-radius: 999px;
+  font-weight: 700;
+}
+
+.role-patient { background: rgba(96,165,250,0.3); color: #bfdbfe; }
+.role-doctor  { background: rgba(52,211,153,0.3); color: #a7f3d0; }
+.role-admin   { background: rgba(251,191,36,0.3);  color: #fde68a; }
+
+.navbar-logout-btn {
+  background: rgba(255,255,255,0.15);
+  color: #fff;
+  border: 1px solid rgba(255,255,255,0.25);
+  transition: all 0.15s;
+}
+
+.navbar-logout-btn:hover {
+  background: rgba(255,255,255,0.25);
+}
+
+.navbar-hamburger {
+  display: none;
+  background: none;
+  border: none;
+  color: #fff;
+  font-size: 1.3rem;
+  cursor: pointer;
+  padding: 6px;
+  line-height: 1;
+}
+
+/* Mobile menu */
+.navbar-mobile-menu {
+  background: #1e3a8a;
+  padding: 12px 20px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.navbar-mobile-link {
+  padding: 10px 14px;
+  color: rgba(255,255,255,0.85);
+  text-decoration: none;
+  font-size: 0.95rem;
+  font-weight: 500;
+  border-radius: 8px;
+  display: block;
+}
+
+.navbar-mobile-link:hover { background: rgba(255,255,255,0.1); color: #fff; }
+
+.navbar-mobile-logout {
+  margin-top: 8px;
+  background: rgba(220,38,38,0.5);
+  border: none;
+  color: #fff;
+  padding: 10px 14px;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  cursor: pointer;
+  text-align: left;
+}
+
+.navbar-mobile-logout:hover { background: rgba(220,38,38,0.7); }
+
+@media (max-width: 768px) {
+  .navbar-links       { display: none; }
+  .navbar-user        { display: none; }
+  .navbar-logout-btn  { display: none; }
+  .navbar-hamburger   { display: block; }
+}
