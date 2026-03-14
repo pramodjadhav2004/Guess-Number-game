@@ -175,7 +175,7 @@ export default function VideoCall({ socket, roomId, isDoctor, onEnd }) {
           onClick={toggleCamera}
           title={cameraOff ? 'Camera On' : 'Camera Off'}
         >
-          {cameraOff ? '📷' : '📷'}
+          {cameraOff ? '📵' : '📷'}
           <span>{cameraOff ? 'Camera On' : 'Camera Off'}</span>
         </button>
 

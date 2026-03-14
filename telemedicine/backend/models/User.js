@@ -31,7 +31,7 @@ const userSchema = new mongoose.Schema(
     age: {
       type: Number,
       min: [0, 'Age cannot be negative'],
-      max: [150, 'Age cannot exceed 150'],
+      max: [120, 'Age cannot exceed 120'],
     },
     gender: {
       type: String,

@@ -101,8 +101,10 @@ def build_feature_array(features: dict):
 def _clamp(value: int, lo: int, hi: int, field: str, errors: list) -> int:
     if value < lo or value > hi:
         clamped = max(lo, min(hi, value))
-        errors.append(
-            f"'{field}' value {value} is out of range [{lo}, {hi}]; clamped to {clamped}."
+        # Clamping is a warning, not a fatal error — do not append to errors.
+        print(
+            f"[preprocessor] Warning: '{field}' value {value} is out of range "
+            f"[{lo}, {hi}]; clamped to {clamped}."
         )
         return clamped
     return value
