@@ -122,7 +122,7 @@ def _parse_visit_type(raw, errors: list) -> int:
         if normalized in ('checkup', 'check-up', 'new', ''):
             return 0
         errors.append(
-            f"Unrecognised visitType '{raw}'; expected 'follow-up' or 'checkup'. Defaulting to 0."
+            f"Unrecognized visitType '{raw}'; expected 'follow-up' or 'checkup'. Defaulting to 0."
         )
         return 0
     errors.append(f"'visitType' has unexpected type {type(raw).__name__}; defaulting to 0.")
