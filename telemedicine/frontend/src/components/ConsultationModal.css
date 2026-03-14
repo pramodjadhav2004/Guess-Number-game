@@ -1,0 +1,74 @@
+.consultation-overlay {
+  animation: fadeIn 0.2s ease;
+}
+
+.consultation-modal {
+  max-width: 520px;
+  animation: slideUp 0.25s ease;
+}
+
+.consultation-modal-body {
+  padding: 8px 0 16px;
+}
+
+.consultation-patient-name {
+  background: #f8fafc;
+  border-radius: 8px;
+  padding: 10px 14px;
+  margin-bottom: 16px;
+  font-size: 0.95rem;
+  color: #475569;
+}
+
+.consultation-prompt {
+  font-size: 0.93rem;
+  color: #64748b;
+  margin-bottom: 20px;
+}
+
+.consultation-choices {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.choice-btn {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  padding: 24px 16px;
+  border: 2px solid #e2e8f0;
+  border-radius: 12px;
+  background: #fff;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.choice-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+}
+
+.choice-chat:hover  { border-color: #2563eb; background: #eff6ff; }
+.choice-video:hover { border-color: #7c3aed; background: #f5f3ff; }
+
+.choice-icon {
+  font-size: 2rem;
+}
+
+.choice-label {
+  font-size: 1rem;
+  font-weight: 700;
+  color: #1e293b;
+}
+
+.choice-desc {
+  font-size: 0.8rem;
+  color: #64748b;
+  text-align: center;
+}
+
+@media (max-width: 480px) {
+  .consultation-choices { grid-template-columns: 1fr; }
+}

@@ -1,0 +1,24 @@
+.admin-dashboard {
+  padding-top: 24px;
+  padding-bottom: 40px;
+}
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+.surge-alert {
+  font-size: 1rem;
+  font-weight: 600;
+  padding: 16px 20px;
+}
+
+@media (max-width: 900px) {
+  .stats-grid { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media (max-width: 500px) {
+  .stats-grid { grid-template-columns: 1fr; }
+}
