@@ -10,6 +10,7 @@ const patientRoutes = require('./routes/patients');
 const doctorRoutes = require('./routes/doctors');
 const queueRoutes = require('./routes/queue');
 const adminRoutes = require('./routes/admin');
+const { authLimiter, apiLimiter } = require('./middleware/rateLimiter');
 
 const { initSocketHandler } = require('./socket/socketHandler');
 const { updateQueueWaitingTimes, checkDoctorInaction, checkStarvation } = require('./services/queueEngine');
@@ -52,11 +53,11 @@ app.get('/health', (req, res) => {
 });
 
 // ─── API Routes ───────────────────────────────────────────────────────────────
-app.use('/api/auth', authRoutes);
-app.use('/api/patients', patientRoutes);
-app.use('/api/doctors', doctorRoutes);
-app.use('/api/queue', queueRoutes);
-app.use('/api/admin', adminRoutes);
+app.use('/api/auth', authLimiter, authRoutes);
+app.use('/api/patients', apiLimiter, patientRoutes);
+app.use('/api/doctors', apiLimiter, doctorRoutes);
+app.use('/api/queue', apiLimiter, queueRoutes);
+app.use('/api/admin', apiLimiter, adminRoutes);
 
 // ─── 404 handler ──────────────────────────────────────────────────────────────
 app.use((req, res) => {
